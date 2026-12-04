@@ -17,7 +17,7 @@ export default function RootLayout() {
       const password = await AsyncStorage.getItem('password');
 
       if (email && password) {
-        router.replace('./index');
+        router.replace('/(tabs)');
       }
       else {
         router.replace('/login');

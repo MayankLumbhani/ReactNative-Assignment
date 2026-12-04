@@ -18,7 +18,7 @@ export default function RegisterScreen(){
             console.log("ALl fields are required");
             return;         
         }
-
+        await AsyncStorage.setItem('name', name);
         await AsyncStorage.setItem('email', email);
         await AsyncStorage.setItem('password', password);
 
