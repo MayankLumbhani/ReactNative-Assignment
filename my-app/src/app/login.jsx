@@ -23,6 +23,7 @@ export default function LoginScreen() {
         }
 
         console.log("loginn successfully");
+        router.replace('/');
 
     }
 

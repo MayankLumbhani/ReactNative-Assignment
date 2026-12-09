@@ -24,7 +24,7 @@ export default function RegisterScreen(){
 
         console.log("Register successfully");
 
-        router.replace('/');
+        router.replace('/login');
 
     } 
 
